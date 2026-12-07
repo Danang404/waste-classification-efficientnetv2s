@@ -1,0 +1,13 @@
+,Jumlah uji,Single-phase (tanpa pembekuan),2 fase + class weight (metode utama),2 fase tanpa class weight,"Phase 1 saja (head, backbone beku)","Backbone tetap beku, epoch+LR Phase 2 sama"
+battery,133,133,131,130,127,127
+biological,147,143,147,147,144,144
+brown-glass,80,78,78,78,76,76
+cardboard,129,126,120,118,112,110
+clothes,776,766,767,769,741,736
+green-glass,73,72,71,72,67,67
+metal,105,95,98,101,89,89
+paper,146,142,141,144,127,122
+plastic,112,100,107,105,87,85
+shoes,284,281,280,275,273,272
+trash,82,80,80,80,73,71
+white-glass,93,90,86,85,72,75

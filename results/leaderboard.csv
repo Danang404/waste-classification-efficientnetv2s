@@ -1,0 +1,6 @@
+Peringkat,Konfigurasi,Benar,Salah,Acc (%),CI95 bawah,CI95 atas,Macro F1,Macro AUC,Yakin rata2,Menit,Beda dgn #1 (p),Setara dgn #1?
+1,Single-phase (tanpa pembekuan),2106,54,97.5,96.81,98.15,0.966,0.998,0.984,15.5,-,-
+2,2 fase + class weight (metode utama),2106,54,97.5,96.81,98.1,0.963,0.999,0.982,34.2,1.0000,YA (tidak beda nyata)
+3,2 fase tanpa class weight,2104,56,97.41,96.71,98.01,0.964,0.999,0.983,34.5,0.8957,YA (tidak beda nyata)
+4,"Phase 1 saja (head, backbone beku)",1988,172,92.04,90.88,93.15,0.887,0.994,0.886,,0.0000,TIDAK (lebih buruk)
+5,"Backbone tetap beku, epoch+LR Phase 2 sama",1974,186,91.39,90.23,92.5,0.88,0.993,0.879,4.6,0.0000,TIDAK (lebih buruk)

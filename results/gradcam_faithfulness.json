@@ -1,0 +1,20 @@
+{
+ "top_10pct": {
+  "mean_drop_gradcam": 0.011238714257876078,
+  "mean_drop_random": 0.04724974910418193,
+  "frac_gradcam_larger": 0.36,
+  "n": 300
+ },
+ "top_20pct": {
+  "mean_drop_gradcam": 0.05837419072786967,
+  "mean_drop_random": 0.08629592994848888,
+  "frac_gradcam_larger": 0.44,
+  "n": 300
+ },
+ "top_40pct": {
+  "mean_drop_gradcam": 0.1528409332036972,
+  "mean_drop_random": 0.16550330996513365,
+  "frac_gradcam_larger": 0.5466666666666666,
+  "n": 300
+ }
+}

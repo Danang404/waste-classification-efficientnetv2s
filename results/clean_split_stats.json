@@ -1,0 +1,29 @@
+{
+ "thresh": 4,
+ "n_raw": 15515,
+ "n_removed_same_class_dups": 646,
+ "n_clean": 14869,
+ "n_groups_total": 14785,
+ "n_groups_multi": 229,
+ "max_group_size": 298,
+ "n_cross_class_groups": 51,
+ "per_split": {
+  "train": 10455,
+  "val": 2254,
+  "test": 2160
+ },
+ "per_class_removed": {
+  "battery": 60,
+  "biological": 10,
+  "brown-glass": 54,
+  "cardboard": 26,
+  "clothes": 112,
+  "green-glass": 90,
+  "metal": 17,
+  "paper": 51,
+  "plastic": 51,
+  "shoes": 31,
+  "trash": 89,
+  "white-glass": 55
+ }
+}
