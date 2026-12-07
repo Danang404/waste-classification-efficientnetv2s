@@ -110,20 +110,6 @@ Notes:
 - Choose which experiments run with the `RUN` dictionary (split, full model, ablations, Grad-CAM). Multi-seed runs are optional and off by default.
 - Mixed-precision training on GPU is not bit-for-bit deterministic, so re-runs can differ from the paper by a few images. The saved splits (`splits/clean.json`) make the data side exactly reproducible.
 
-## Citation
-
-If you use this code, please cite the paper (details to be updated after publication):
-
-```bibtex
-@article{prakosa2026waste,
-  title   = {Multi-Category Recyclable Waste Classification Using EfficientNetV2-S and Gradient-weighted Class Activation Mapping},
-  author  = {Prakosa, Danang Yudo and Rahardi, Majid},
-  journal = {Sinkron: Jurnal dan Penelitian Teknik Informatika},
-  year    = {2026},
-  doi     = {10.33395/sinkron.xxx.xxx}
-}
-```
-
 ## Acknowledgments
 
 Dataset: Mohamed (2020), *Garbage Classification (12 classes)*, Kaggle. Model: Tan & Le (2021), *EfficientNetV2*. Grad-CAM: Selvaraju et al. (2020).
